@@ -54,6 +54,7 @@ Everyday Practice
 | [0368-largest-divisible-subset](https://github.com/Rudraksh2605/DSA/tree/master/0368-largest-divisible-subset) |
 | [1025-divisor-game](https://github.com/Rudraksh2605/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Rudraksh2605/DSA/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Rudraksh2605/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Brainteaser
@@ -75,6 +76,7 @@ Everyday Practice
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Bit Manipulation
 |  |
@@ -117,6 +119,7 @@ Everyday Practice
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Rudraksh2605/DSA/tree/master/0300-longest-increasing-subsequence) |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
 ## Tree
 |  |
 | ------- |
@@ -149,4 +152,24 @@ Everyday Practice
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Rudraksh2605/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
