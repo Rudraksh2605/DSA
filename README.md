@@ -129,6 +129,7 @@ Everyday Practice
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/Rudraksh2605/DSA/tree/master/0337-house-robber-iii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -147,6 +148,7 @@ Everyday Practice
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Rudraksh2605/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Design
 |  |
@@ -172,4 +174,16 @@ Everyday Practice
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
