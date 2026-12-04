@@ -11,6 +11,7 @@ Everyday Practice
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Rudraksh2605/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Rudraksh2605/DSA/tree/master/3499-maximize-active-section-with-trade-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Rudraksh2605/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -186,4 +187,8 @@ Everyday Practice
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Rudraksh2605/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
