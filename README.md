@@ -34,6 +34,7 @@ Everyday Practice
 ## Array
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Rudraksh2605/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0221-maximal-square](https://github.com/Rudraksh2605/DSA/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/Rudraksh2605/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Rudraksh2605/DSA/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -100,11 +101,13 @@ Everyday Practice
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Rudraksh2605/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0221-maximal-square](https://github.com/Rudraksh2605/DSA/tree/master/0221-maximal-square) |
 | [1260-shift-2d-grid](https://github.com/Rudraksh2605/DSA/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Rudraksh2605/DSA/tree/master/0059-spiral-matrix-ii) |
 | [1260-shift-2d-grid](https://github.com/Rudraksh2605/DSA/tree/master/1260-shift-2d-grid) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rudraksh2605/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
