@@ -44,6 +44,7 @@ Everyday Practice
 | [1260-shift-2d-grid](https://github.com/Rudraksh2605/DSA/tree/master/1260-shift-2d-grid) |
 | [1357-apply-discount-every-n-orders](https://github.com/Rudraksh2605/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Rudraksh2605/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Rudraksh2605/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -136,6 +137,7 @@ Everyday Practice
 | ------- |
 | [0337-house-robber-iii](https://github.com/Rudraksh2605/DSA/tree/master/0337-house-robber-iii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
 |  |
@@ -156,6 +158,7 @@ Everyday Practice
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Rudraksh2605/DSA/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Design
 |  |
 | ------- |
@@ -200,4 +203,16 @@ Everyday Practice
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Rudraksh2605/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
