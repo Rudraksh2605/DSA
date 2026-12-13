@@ -8,6 +8,7 @@ Everyday Practice
 | ------- |
 | [0097-interleaving-string](https://github.com/Rudraksh2605/DSA/tree/master/0097-interleaving-string) |
 | [1668-maximum-repeating-substring](https://github.com/Rudraksh2605/DSA/tree/master/1668-maximum-repeating-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/Rudraksh2605/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Rudraksh2605/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Rudraksh2605/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Rudraksh2605/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
