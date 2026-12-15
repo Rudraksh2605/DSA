@@ -49,6 +49,7 @@ Everyday Practice
 | [1260-shift-2d-grid](https://github.com/Rudraksh2605/DSA/tree/master/1260-shift-2d-grid) |
 | [1357-apply-discount-every-n-orders](https://github.com/Rudraksh2605/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rudraksh2605/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Rudraksh2605/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -115,6 +116,7 @@ Everyday Practice
 | [0059-spiral-matrix-ii](https://github.com/Rudraksh2605/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0221-maximal-square](https://github.com/Rudraksh2605/DSA/tree/master/0221-maximal-square) |
 | [1260-shift-2d-grid](https://github.com/Rudraksh2605/DSA/tree/master/1260-shift-2d-grid) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rudraksh2605/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
@@ -151,6 +153,7 @@ Everyday Practice
 | ------- |
 | [0337-house-robber-iii](https://github.com/Rudraksh2605/DSA/tree/master/0337-house-robber-iii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -201,6 +204,7 @@ Everyday Practice
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
