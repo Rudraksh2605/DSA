@@ -35,6 +35,7 @@ Everyday Practice
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rudraksh2605/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Rudraksh2605/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Rudraksh2605/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rudraksh2605/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rudraksh2605/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Rudraksh2605/DSA/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Array
@@ -58,6 +59,7 @@ Everyday Practice
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Rudraksh2605/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Rudraksh2605/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rudraksh2605/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rudraksh2605/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Rudraksh2605/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Rudraksh2605/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Rudraksh2605/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -237,4 +239,12 @@ Everyday Practice
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rudraksh2605/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rudraksh2605/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
