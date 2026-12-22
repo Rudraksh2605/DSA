@@ -57,6 +57,7 @@ Everyday Practice
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Rudraksh2605/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [2012-sum-of-beauty-in-the-array](https://github.com/Rudraksh2605/DSA/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rudraksh2605/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/Rudraksh2605/DSA/tree/master/2104-sum-of-subarray-ranges) |
