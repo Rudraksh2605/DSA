@@ -77,6 +77,7 @@ Everyday Practice
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Rudraksh2605/DSA/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/Rudraksh2605/DSA/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Rudraksh2605/DSA/tree/master/0343-integer-break) |
 | [0368-largest-divisible-subset](https://github.com/Rudraksh2605/DSA/tree/master/0368-largest-divisible-subset) |
 | [1025-divisor-game](https://github.com/Rudraksh2605/DSA/tree/master/1025-divisor-game) |
@@ -87,6 +88,7 @@ Everyday Practice
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Rudraksh2605/DSA/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Rudraksh2605/DSA/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
