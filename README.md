@@ -80,6 +80,7 @@ Everyday Practice
 | [0319-bulb-switcher](https://github.com/Rudraksh2605/DSA/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Rudraksh2605/DSA/tree/master/0343-integer-break) |
 | [0368-largest-divisible-subset](https://github.com/Rudraksh2605/DSA/tree/master/0368-largest-divisible-subset) |
+| [0672-bulb-switcher-ii](https://github.com/Rudraksh2605/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/Rudraksh2605/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Rudraksh2605/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Rudraksh2605/DSA/tree/master/1201-ugly-number-iii) |
@@ -111,6 +112,7 @@ Everyday Practice
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Rudraksh2605/DSA/tree/master/0672-bulb-switcher-ii) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Rudraksh2605/DSA/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Rudraksh2605/DSA/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Enumeration
@@ -172,6 +174,7 @@ Everyday Practice
 |  |
 | ------- |
 | [0337-house-robber-iii](https://github.com/Rudraksh2605/DSA/tree/master/0337-house-robber-iii) |
+| [0672-bulb-switcher-ii](https://github.com/Rudraksh2605/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
@@ -224,6 +227,7 @@ Everyday Practice
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Rudraksh2605/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
