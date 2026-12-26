@@ -204,6 +204,7 @@ Everyday Practice
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Rudraksh2605/DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rudraksh2605/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Rudraksh2605/DSA/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Design
 |  |
 | ------- |
@@ -234,6 +235,7 @@ Everyday Practice
 | [0672-bulb-switcher-ii](https://github.com/Rudraksh2605/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rudraksh2605/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/Rudraksh2605/DSA/tree/master/1992-find-all-groups-of-farmland) |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Rudraksh2605/DSA/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Topological Sort
 |  |
 | ------- |
@@ -267,6 +269,7 @@ Everyday Practice
 ## Prefix Sum
 |  |
 | ------- |
+| [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Rudraksh2605/DSA/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Rudraksh2605/DSA/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Li Chao Tree
 |  |
